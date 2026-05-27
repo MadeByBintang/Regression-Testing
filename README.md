@@ -101,7 +101,7 @@ Regression testing itu pengujian ulang yang dilakukan setelah ada perubahan di k
 
 ```bash
 # clone dulu
-git clone https://github.com/USERNAME/Regression-Testing.git
+git clone https://github.com/MadeByBintang/Regression-Testing.git
 cd Regression-Testing
 
 # optional tapi recommended: bikin virtual environment
