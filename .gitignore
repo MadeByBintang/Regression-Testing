@@ -1,0 +1,54 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+
+# === Virtual Environment ===
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === Test Reports (generated files, jangan diupload) ===
+reports/*.html
+reports/*.xml
+reports/*.json
+reports/assets/
+
+# === Screenshots (kalau ada) ===
+screenshots/
+
+# === Logs ===
+*.log
+geckodriver.log
+chromedriver.log
+
+# === Selenium / WebDriver cache ===
+.wdm/
+
+# === pytest ===
+.pytest_cache/
+.coverage
+htmlcov/
+
+# === pyenv ===
+.python-version
+
+# === Windows ===
+desktop.ini
