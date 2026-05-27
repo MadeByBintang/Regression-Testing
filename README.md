@@ -124,8 +124,6 @@ python -m pytest tests/test_positive_scenarios.py -v
 # test negatif aja
 python -m pytest tests/test_negative_scenarios.py -v
 
-# generate laporan HTML
-python -m pytest tests/ -v --html=reports/report.html --self-contained-html
 
 # jalanin 1 test spesifik buat debugging
 python -m pytest tests/test_positive_scenarios.py::TestPositiveScenarios::test_TC_POS_001_register_new_user -v -s
@@ -155,11 +153,8 @@ Regression-Testing/
 │   ├── test_positive_scenarios.py   # 20 skenario positif
 │   └── test_negative_scenarios.py   # 20 skenario negatif
 │
-├── utils/
-│   └── test_data.py              # konstanta & helper function buat test data
-│
-└── reports/                      # hasil test HTML disimpen di sini
-    └── .gitkeep
+└── utils/
+    └── test_data.py              # konstanta & helper function buat test data
 ```
 
 ---
@@ -171,7 +166,6 @@ Regression-Testing/
 | Python | 3.13 | Bahasa utama |
 | Selenium | 4.18.1 | Kontrol browser |
 | pytest | 8.1.1 | Framework testing |
-| pytest-html | 4.1.1 | Bikin laporan HTML |
 | Selenium Manager | built-in | Download ChromeDriver otomatis |
 | Brave Browser | 1.90 / Chromium 148 | Browser yang dipake |
 
